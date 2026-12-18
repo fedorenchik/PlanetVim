@@ -3,21 +3,6 @@
 version = 4
 
 [[package]]
-name = "addr2line"
-version = "0.24.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dfbe277e56a376000877090da837660b4427aad530e3028d44e0bffe4f89a1c1"
-dependencies = [
- "gimli",
-]
-
-[[package]]
-name = "adler2"
-version = "2.0.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "512761e0bb2578dd7380c6baaa0f4ce03e84f95e960231d1dec8bf4d7d6e2627"
-
-[[package]]
 name = "aho-corasick"
 version = "0.7.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -31,21 +16,6 @@ name = "autocfg"
 version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d468802bab17cbc0cc575e9b053f41e72aa36bfa6b7f55e3529ffa43161b97fa"
-
-[[package]]
-name = "backtrace"
-version = "0.3.74"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8d82cb332cdfaed17ae235a638438ac4d4839913cc2af585c3c6746e8f8bee1a"
-dependencies = [
- "addr2line",
- "cfg-if",
- "libc",
- "miniz_oxide",
- "object",
- "rustc-demangle",
- "windows-targets 0.52.6",
-]
 
 [[package]]
 name = "bitflags"
@@ -123,7 +93,7 @@ checksum = "baf1de4339761588bc0619e3cbc0120ee582ebb74b53b4efbf79117bd2da40fd"
 
 [[package]]
 name = "code_tools"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "cargo_metadata",
  "maple_config",
@@ -150,7 +120,7 @@ dependencies = [
 
 [[package]]
 name = "dirs"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "directories",
 ]
@@ -217,7 +187,7 @@ dependencies = [
 
 [[package]]
 name = "extracted_fzy"
-version = "0.1.54"
+version = "0.1.55"
 
 [[package]]
 name = "form_urlencoded"
@@ -296,12 +266,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "gimli"
-version = "0.31.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "07e28edb80900c19c28f1072f2e8aeca7fa06b23cd4169cefe1af5aa3260783f"
-
-[[package]]
 name = "grep-matcher"
 version = "0.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -348,7 +312,7 @@ dependencies = [
 
 [[package]]
 name = "icon"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "itertools",
  "pattern",
@@ -452,9 +416,9 @@ dependencies = [
 
 [[package]]
 name = "maple_config"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
- "dirs 0.1.54",
+ "dirs 0.1.55",
  "once_cell",
  "paths",
  "serde",
@@ -465,9 +429,9 @@ dependencies = [
 
 [[package]]
 name = "maple_lsp"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
- "dirs 0.1.54",
+ "dirs 0.1.55",
  "futures-util",
  "lsp-types",
  "parking_lot",
@@ -484,7 +448,7 @@ dependencies = [
 
 [[package]]
 name = "matcher"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "code_tools",
  "extracted_fzy",
@@ -522,15 +486,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "miniz_oxide"
-version = "0.8.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ffbe83022cedc1d264172192511ae958937694cd57ce297164951b8b3568394"
-dependencies = [
- "adler2",
-]
-
-[[package]]
 name = "mio"
 version = "1.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -558,15 +513,6 @@ checksum = "bf33f538733d1a5a3494b836ba913207f14d9d4a1d3cd67030c5061bdd2cac85"
 dependencies = [
  "memchr",
  "unicode-segmentation",
-]
-
-[[package]]
-name = "object"
-version = "0.36.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "62948e14d923ea95ea2c7c86c71013138b66525b86bdc08d2dcc262bdb497b87"
-dependencies = [
- "memchr",
 ]
 
 [[package]]
@@ -606,9 +552,9 @@ dependencies = [
 
 [[package]]
 name = "paths"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
- "dirs 0.1.54",
+ "dirs 0.1.55",
  "dunce",
  "itertools",
  "serde",
@@ -617,7 +563,7 @@ dependencies = [
 
 [[package]]
 name = "pattern"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "once_cell",
  "regex",
@@ -649,7 +595,7 @@ checksum = "280dc24453071f1b63954171985a0b0d30058d287960968b9b2aca264c8d4ee6"
 
 [[package]]
 name = "printer"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "icon",
  "pattern",
@@ -786,7 +732,7 @@ checksum = "49b3de9ec5dc0a3417da371aab17d729997c15010e7fd24ff707773a33bddb64"
 
 [[package]]
 name = "rpc"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "serde",
  "serde_json",
@@ -794,12 +740,6 @@ dependencies = [
  "tokio",
  "tracing",
 ]
-
-[[package]]
-name = "rustc-demangle"
-version = "0.1.24"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "719b953e2095829ee67db738b3bfa9fa368c94900df327b3f07fe6e794d2fe1f"
 
 [[package]]
 name = "rustix"
@@ -988,25 +928,24 @@ checksum = "1f3ccbac311fea05f86f61904b462b55fb3df8837a366dfc601a0161d0532f20"
 
 [[package]]
 name = "tokio"
-version = "1.42.0"
+version = "1.50.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5cec9b21b0450273377fc97bd4c33a8acffc8c996c987a7c5b319a0083707551"
+checksum = "27ad5e34374e03cfffefc301becb44e9dc3c17584f414349ebe29ed26661822d"
 dependencies = [
- "backtrace",
  "bytes",
  "libc",
  "mio",
  "pin-project-lite",
  "signal-hook-registry",
  "tokio-macros",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
 name = "tokio-macros"
-version = "2.4.0"
+version = "2.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "693d596312e88961bc67d7f1f97af8a70227d9f90c31bba5806eec004978d752"
+checksum = "5c55a2eff8b69ce66c84f85e1da1c233edc36ceb85a2058d11b0d6a3c7e7569c"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1080,7 +1019,7 @@ dependencies = [
 
 [[package]]
 name = "types"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "icon",
  "pattern",
@@ -1139,7 +1078,7 @@ dependencies = [
 
 [[package]]
 name = "utils"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "bytecount",
  "memchr",
@@ -1189,6 +1128,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "712e227841d057c1ee1cd2fb22fa7e5a5461ae8e48fa2ca79ec42cfc1931183f"
 
 [[package]]
+name = "windows-link"
+version = "0.2.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5"
+
+[[package]]
 name = "windows-sys"
 version = "0.48.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1213,6 +1158,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1e38bc4d79ed67fd075bcc251a1c39b32a1776bbe92e5bef1f0bf1f8c531853b"
 dependencies = [
  "windows-targets 0.52.6",
+]
+
+[[package]]
+name = "windows-sys"
+version = "0.61.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc"
+dependencies = [
+ "windows-link",
 ]
 
 [[package]]
