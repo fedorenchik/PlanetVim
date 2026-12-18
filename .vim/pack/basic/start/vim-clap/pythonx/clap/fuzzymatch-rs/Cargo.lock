@@ -79,9 +79,9 @@ checksum = "2c676a478f63e9fa2dd5368a42f28bba0d6c560b775f38583c8bbaa7fcd67c9c"
 
 [[package]]
 name = "bytes"
-version = "1.9.0"
+version = "1.12.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "325918d6fe32f23b19878fe4b34794ae41fc19ddbe53b10571a4874d44ffd39b"
+checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
 
 [[package]]
 name = "camino"
@@ -123,7 +123,7 @@ checksum = "baf1de4339761588bc0619e3cbc0120ee582ebb74b53b4efbf79117bd2da40fd"
 
 [[package]]
 name = "code_tools"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "cargo_metadata",
  "maple_config",
@@ -150,7 +150,7 @@ dependencies = [
 
 [[package]]
 name = "dirs"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "directories",
 ]
@@ -217,7 +217,7 @@ dependencies = [
 
 [[package]]
 name = "extracted_fzy"
-version = "0.1.54"
+version = "0.1.55"
 
 [[package]]
 name = "form_urlencoded"
@@ -348,7 +348,7 @@ dependencies = [
 
 [[package]]
 name = "icon"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "itertools",
  "pattern",
@@ -452,9 +452,9 @@ dependencies = [
 
 [[package]]
 name = "maple_config"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
- "dirs 0.1.54",
+ "dirs 0.1.55",
  "once_cell",
  "paths",
  "serde",
@@ -465,9 +465,9 @@ dependencies = [
 
 [[package]]
 name = "maple_lsp"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
- "dirs 0.1.54",
+ "dirs 0.1.55",
  "futures-util",
  "lsp-types",
  "parking_lot",
@@ -484,7 +484,7 @@ dependencies = [
 
 [[package]]
 name = "matcher"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "code_tools",
  "extracted_fzy",
@@ -606,9 +606,9 @@ dependencies = [
 
 [[package]]
 name = "paths"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
- "dirs 0.1.54",
+ "dirs 0.1.55",
  "dunce",
  "itertools",
  "serde",
@@ -617,7 +617,7 @@ dependencies = [
 
 [[package]]
 name = "pattern"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "once_cell",
  "regex",
@@ -649,7 +649,7 @@ checksum = "280dc24453071f1b63954171985a0b0d30058d287960968b9b2aca264c8d4ee6"
 
 [[package]]
 name = "printer"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "icon",
  "pattern",
@@ -786,7 +786,7 @@ checksum = "49b3de9ec5dc0a3417da371aab17d729997c15010e7fd24ff707773a33bddb64"
 
 [[package]]
 name = "rpc"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "serde",
  "serde_json",
@@ -1080,7 +1080,7 @@ dependencies = [
 
 [[package]]
 name = "types"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "icon",
  "pattern",
@@ -1139,7 +1139,7 @@ dependencies = [
 
 [[package]]
 name = "utils"
-version = "0.1.54"
+version = "0.1.55"
 dependencies = [
  "bytecount",
  "memchr",
